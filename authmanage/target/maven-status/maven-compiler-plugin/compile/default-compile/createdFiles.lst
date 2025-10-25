@@ -1,0 +1,10 @@
+com\authmanage\AuthmanageApplication.class
+com\authmanage\UserRepository.class
+com\authmanage\SecurityConfig.class
+com\authmanage\JwtUtils.class
+com\authmanage\AuthRequest.class
+com\authmanage\JwtAuthFilter.class
+com\authmanage\CorsConfig.class
+com\authmanage\CustomUserDetailsService.class
+com\authmanage\AuthController.class
+com\authmanage\User.class
